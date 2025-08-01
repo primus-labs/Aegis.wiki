@@ -2,6 +2,7 @@ This page is for some common and frequently asked questions about Aegis.
 
 ## Running Errors
 - Can not find libOPENFHEbinfhe.so.1
+
   ```python
 Traceback (most recent call last):
   File "/home/xjq/.local/lib/python3.10/site-packages/primus/aegis/utils.py", line 24, in load_dependencis
@@ -21,6 +22,7 @@ Traceback (most recent call last):
     raise RuntimeError(f"Failed to load dependencis library: {e}")
 RuntimeError: Failed to load dependencis library: libOPENFHEbinfhe.so.1: cannot open shared object file: No such file or directory
   ```
+
   You can solve the problem by exporting `LD_LIBRARY_PATH` which contains the path where openfhe is installed.
 
 
