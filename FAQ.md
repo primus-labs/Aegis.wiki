@@ -3,7 +3,8 @@ This page is for some common and frequently asked questions about Aegis.
 ## Running Errors
 ### Can not find libOPENFHEbinfhe.so.1
 
-  ```python
+If you encounter error as below
+  ```log
 Traceback (most recent call last):
   File "/home/xjq/.local/lib/python3.10/site-packages/primus/aegis/utils.py", line 24, in load_dependencis
     ctypes.CDLL(lib_path_str)
