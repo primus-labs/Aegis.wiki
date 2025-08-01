@@ -1,7 +1,7 @@
 This page is for some common and frequently asked questions about Aegis.
 
 ## Running Errors
-- Can not find libOPENFHEbinfhe.so.1
+### Can not find libOPENFHEbinfhe.so.1
 
   ```python
 Traceback (most recent call last):
